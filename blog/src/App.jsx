@@ -2,7 +2,7 @@ import ReflexSim from './components/ReflexSim.jsx'
 import { ParetoChart, CliffChart, DriftChart, AblationChart, ResultsTable } from './components/Charts.jsx'
 import data, { bench, safePoint, pct, MODELS, BENCHES, BENCH_LABEL, MODEL_LABEL } from './lib/data.js'
 
-const REPO = 'https://github.com/solanaminter/system-zero-reflex-cliffs'
+const REPO = 'https://github.com/dylanler/system-zero-reflex-cliffs'
 const meta = data.meta
 const m3 = data.models['qwen2.5-3b']
 const m15 = data.models['qwen2.5-1.5b']
