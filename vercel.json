@@ -1,5 +1,7 @@
 {
-  "buildCommand": "cd blog && npm install && npm run build",
-  "outputDirectory": "blog/dist",
-  "installCommand": "true"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci --prefix blog",
+  "buildCommand": "npm run build --prefix blog",
+  "outputDirectory": "blog/dist"
 }

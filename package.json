@@ -1,0 +1,15 @@
+{
+  "name": "system-zero-reflex-cliffs",
+  "private": true,
+  "description": "Root wrapper so Vercel builds the Vite blog in blog/",
+  "scripts": {
+    "build": "npm ci --prefix blog && npm run build --prefix blog",
+    "dev": "npm run dev --prefix blog"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
